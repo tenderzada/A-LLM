@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+datasets
+peft
+bitsandbytes
+accelerate
+tqdm
+scipy
+sentencepiece
